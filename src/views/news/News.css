@@ -1,0 +1,126 @@
+.header-wrapper {
+  width: 95%;
+  margin-top: 20px;   /* 顶部空隙 */
+  margin-left: 20px;
+}
+.header-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;          /* 箭头/标题/分类之间的间距 */
+  margin-bottom: 20px;
+}
+/* 返回箭头按钮 */
+.back-btn {
+  font-size: 18px;
+  color: #333;
+  cursor: pointer;
+  padding: 4px;
+  line-height: 1;
+  border: none;
+  background: transparent;
+  &:hover {
+    color: #1890ff;
+  }
+}
+
+.news-preview-container {
+  padding: 20px;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+}
+/* 导航条 */
+.breadcrumb {
+  margin-bottom: 20px;
+}
+/* 头部行 */
+.header-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;          /* 箭头/标题/分类之间的间距 */
+  margin-bottom: 20px;
+}
+/* 返回箭头按钮 */
+.back-btn {
+  font-size: 18px;
+  color: #333;
+  cursor: pointer;
+  padding: 4px;
+  line-height: 1;
+  border: none;
+  background: transparent;
+  &:hover {
+    color: #1890ff;
+  }
+}
+
+/* 操作按钮 */
+.action-button {
+  margin-right: 10px;
+}
+
+/* 速报标题 */
+.news-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 0;
+}
+
+/* 分类 */
+.category {
+  font-size: 18px;
+  color: #555;
+}
+
+/*整个信息区 */
+.info-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;          /* 行与行之间的间距 */
+  padding: 12px 0;
+}
+
+/* 单行：3 列等宽 */
+.info-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;         /* 列与列之间的间距 */
+}
+
+/* 每一列：固定宽度，保证上下对齐 */
+.info-cell {
+  flex: 0 0 30%; 
+  font-size: 15px;
+  color: #555;
+}
+
+/* 冒号前的文字加粗 */
+.label {
+  font-weight: 600;
+  margin-right: 4px;
+}
+
+/* 分隔线 */
+.divider {
+  margin: 30px 0;
+}
+
+/* 速报内容 */
+.news-content {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  word-wrap: break-word;
+}
+
+/* 响应式调整 */
+@media (max-width: 768px) {
+  .header-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .action-button {
+    margin-bottom: 10px;
+  }
+}
