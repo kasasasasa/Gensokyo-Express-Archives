@@ -1,8 +1,12 @@
-# Getting Started with Create React App
+## 基于 React Router v6 + Ant Design 的幻想简报新闻区域管理系统
+1. 掌握初始化工程实现项目的搭建
+2. 使用 Ant Design 4.24 组件库，结合 @ant-design/colors 设置主题色，实现业务组件的封装。
+3. 采用 Card + Steps 布局，用 Form 为编辑稿件页搭好相关字段，正文部分导入 TinyMCE 富文本编辑器。
+4. 封装 Layout 组件，内含 Menu 与 Breadcrumb，菜单收折核心页面可正常跳转，组件与主题色 100% 可复
+用，表单校验、表格交互、面包屑、菜单折叠等前端体验已在 json-server 环境下调试完毕。
+5. 封装了“各区域发布稿件”的数据，使用 Apache ECharts 进行了柱状图、饼状图的动态显示。
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
-
-## Available Scripts
+***
 
 In the project directory, you can run:
 
